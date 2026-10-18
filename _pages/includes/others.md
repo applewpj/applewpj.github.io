@@ -10,7 +10,7 @@
 
 - **NeurIPS 2026 Top Reviewer**.
 - **ICML 2026 Gold Reviewer**.
-- Invited reviewer for NeurIPS, ICML, ICLR, ACL, EMNLP, IEEE TPAMI, and IEEE JSTSP.
+- Invited reviewer for NeurIPS, ICML, ICLR, ACL, EMNLP, AAAI, IEEE TPAMI, and IEEE JSTSP.
 
 <!-- # 🛠 Technical Skills
 
