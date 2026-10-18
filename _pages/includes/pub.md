@@ -26,7 +26,7 @@ _Under Review_
 
 **Pingjie Wang**<sup>*</sup>, Zechen Hu<sup>*</sup>, Peiru Yang<sup>*</sup>, Fu Guo, Debing Zhang
 
-_NeurIPS 2026 <span style="color: #8B0000;">Spotlight</span>_
+_NeurIPS 2026 <span style="color: #8B0000;">Spotlight (0.95\%)</span>_
 
 [[Paper]](https://arxiv.org/abs/2606.29858) [[Code]](https://github.com/applewpj/token-learning-spectrum)
 
