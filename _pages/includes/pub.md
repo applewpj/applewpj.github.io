@@ -2,9 +2,22 @@
 
 <sup>*</sup> Equal contribution.
 
+
 ## 2026
 
-<!-- - `ICLR 2027 Under Review` **Scalable Data Selection via Language-Model Distribution Resampling**, **Pingjie Wang**, Zechen Hu, et al. -->
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/publications/pair.png' alt="PAIR-19M continued pre-training accuracy versus the candidate corpus" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Small Models Know Which Data Scales**
+
+**Pingjie Wang**, Zechen Hu, Peiru Yang, Zixuan Gu, Qi Fu Xianmeng Zhang, Yu Wang.
+
+_Under Review_
+
+<small>We propose PAIR, which uses paired lightweight language models to reconstruct a target-aligned training distribution, and show that data selected by a 19M scorer yields a 3.9× data-efficiency speedup that persists from 1e18 to 1e21 FLOPs.</small>
+</div>
+</div>
+
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026 Spotlight</div><img src='images/publications/token-learning-spectrum.jpg' alt="Token-level learning trajectories and learning-time spectrum" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
