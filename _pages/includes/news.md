@@ -1,12 +1,12 @@
 # 🔥 News
-- *2026.10*: 🎉 Honored to serve as an **NeurIPS 2026 Top Reviewer**!
-- *2026.09* 🎉 Our latest work [Smooth Scaling Laws Hide Stepwise Token Learning](https://arxiv.org/abs/2606.29858) has been accepted to **NeurIPS 2026 <span style="color: #8B0000;"> Spotlight (0.95%)</span>**!
-- *2026.07*: 🎉 Our latest work [Smooth Scaling Laws Hide Stepwise Token Learning](https://arxiv.org/abs/2606.29858) and its [code](https://github.com/applewpj/token-learning-spectrum) are released!
+- *2026.11*: 🎉 The interactive [<img src="images/stepwise-token-learning.svg" alt="" class="stepwise-icon">Project Page](https://applewpj.github.io/stepwise-token-learning/){: .stepwise-accent} of [Stepwise Token Learning](https://openreview.net/forum?id=THZDVZArRH){: .stepwise-name} is live, with [Code](https://github.com/applewpj/stepwise-token-learning){: .stepwise-accent}, [Data](https://huggingface.co/datasets/applewpj/stepwise-token-learning){: .stepwise-accent}, and [Colab](https://colab.research.google.com/github/applewpj/stepwise-token-learning/blob/main/notebooks/quickstart.ipynb){: .stepwise-accent}. **Come and play!**{: .stepwise-accent}
+- *2026.10*: 🎉 Honored to serve as a **NeurIPS 2026 Top Reviewer**!
+- *2026.09*: 🎉 Our work [Stepwise Token Learning](https://openreview.net/forum?id=THZDVZArRH){: .stepwise-name} is accepted by **NeurIPS 2026 <span style="color: #8B0000;">Spotlight (0.95%)</span>**!
 - *2026.06*: 🎉 Honored to serve as an **ICML 2026 Gold Reviewer**!
 - *2026.05*: 🎉 Our work [NTK-Selector](https://openreview.net/pdf?id=y1AV6cX8dX) is accepted by **ICML 2026**!
 - *2026.04*: 🎉 Our two works [GuessBench](https://aclanthology.org/2026.acl-long.1264.pdf) and [CrossOmni](https://aclanthology.org/2026.acl-long.1217.pdf) are accepted by **ACL 2026 Main**!
 - *2026.04*: 🎉 Our work [AnchorNet](https://ieeexplore.ieee.org/abstract/document/11471045) is accepted by **IEEE JSTSP**!
-- *2025.11*: 🎉 Our two works [DSVD](https://aclanthology.org/2025.emnlp-main.1050/) is accepted by **EMNLP 2025 Main**, [D2R](https://aclanthology.org/anthology-files/pdf/findings/2025.findings-emnlp.349.pdf) is accepted by **EMNLP 2025 Findings**!
+- *2025.11*: 🎉 Our two works [DSVD](https://aclanthology.org/2025.emnlp-main.1050/) and [D2R](https://aclanthology.org/anthology-files/pdf/findings/2025.findings-emnlp.349.pdf) are accepted by **EMNLP 2025 Main** and **EMNLP 2025 Findings**, respectively!
 - *2025.07*: 🎉 Our work [MedOmniKB](https://aclanthology.org/2025.acl-long.742.pdf) is accepted by **ACL 2025 Main**!
 - *2025.05*: 🎉 Our work [DiSF](https://arxiv.org/abs/2504.20644) is accepted by **ICLR 2025 <span style="color: #8B0000;">Oral</span>**!
 - *2025.05*: 🎉 Our work [LIAR](https://ieeexplore.ieee.org/abstract/document/11002425) is accepted by **IEEE JSTSP**!

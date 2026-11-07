@@ -28,7 +28,7 @@ _Under Review_
 
 _NeurIPS 2026 <span style="color: #8B0000;">Spotlight (0.95%)</span>_
 
-[[Paper]](https://arxiv.org/abs/2606.29858) [[Code]](https://github.com/applewpj/token-learning-spectrum)
+[<img src="images/stepwise-token-learning.svg" alt="" class="stepwise-icon">[Project]](https://applewpj.github.io/stepwise-token-learning/){: .stepwise-accent} [[Paper]](https://arxiv.org/abs/2606.29858) [[Code]](https://github.com/applewpj/token-learning-spectrum)
 
 <small>We show that smooth scaling laws emerge from localized token-level learning events and use the learning-time spectrum to explain and improve training dynamics.</small>
 </div>

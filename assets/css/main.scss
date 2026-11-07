@@ -137,3 +137,31 @@ h1:before, .anchor:before {
     font-style: italic;
     white-space: nowrap;
 }
+
+$stepwise-accent: #4b44ce;
+$stepwise-accent-soft: #efeefc;
+
+.stepwise-accent {
+    color: $stepwise-accent;
+}
+
+a.stepwise-name {
+    padding: 0 .45em;
+    border-radius: 999px;
+    color: $stepwise-accent;
+    background-color: $stepwise-accent-soft;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.stepwise-icon {
+    width: 1em;
+    height: 1em;
+    margin-right: .25em;
+    vertical-align: -.125em;
+}
+
+.page__content a:hover .stepwise-icon {
+    box-shadow: none;
+}
