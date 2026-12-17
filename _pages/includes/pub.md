@@ -5,7 +5,7 @@
 
 ## 2026
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/publications/pair.png' alt="PAIR-19M continued pre-training accuracy versus the candidate corpus" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/publications/pair.png' alt="PAIR-19M continued pre-training accuracy versus the candidate corpus" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Small Models Know Which Data Scales**
