@@ -1,4 +1,5 @@
 # 🔥 News
+- *2026.12*: 🎉 Our two works [PAIR](https://openreview.net/pdf?id=gEWI6zkyM8) and [LongFocus](https://openreview.net/pdf?id=zKexmF31Cy) are accepted by **ICLR 2027**!
 - *2026.11*: 🎉 The interactive [<img src="images/stepwise-token-learning.svg" alt="" class="stepwise-icon">Project Page](https://applewpj.github.io/stepwise-token-learning/){: .stepwise-accent} of [Stepwise Token Learning](https://openreview.net/forum?id=THZDVZArRH){: .stepwise-name} is live, with [Code](https://github.com/applewpj/stepwise-token-learning){: .stepwise-accent}, [Data](https://huggingface.co/datasets/applewpj/stepwise-token-learning){: .stepwise-accent}, and [Colab](https://colab.research.google.com/github/applewpj/stepwise-token-learning/blob/main/notebooks/quickstart.ipynb){: .stepwise-accent}. **Come and play!**{: .stepwise-accent}
 - *2026.10*: 🎉 Honored to serve as a **NeurIPS 2026 Top Reviewer**!
 - *2026.09*: 🎉 Our work [Stepwise Token Learning](https://openreview.net/forum?id=THZDVZArRH){: .stepwise-name} is accepted by **NeurIPS 2026 <span style="color: #8B0000;">Spotlight (0.95%)</span>**!

@@ -12,7 +12,9 @@
 
 **Pingjie Wang**, Zechen Hu, Peiru Yang, Zixuan Gu, Qi Fu Xianmeng Zhang, Yu Wang.
 
-_Under Review_
+_ICLR 2027_
+
+[[Paper]](https://openreview.net/forum?id=gEWI6zkyM8)
 
 <small>We propose PAIR, which uses paired lightweight language models to reconstruct a target-aligned training distribution, and show that data selected by a 19M scorer yields a 3.9× data-efficiency speedup that persists from 1e18 to 1e21 FLOPs.</small>
 </div>
@@ -98,7 +100,20 @@ _ICLR 2025 <span style="color: #8B0000;">Oral</span>_
 </div>
 </div>
 
-- `ICASSP 2025 Oral` AuscMLLM: Bridging Classification and Reasoning in Heart Sound Analysis with a Multimodal Large Language Model. Zihan Zhao<sup>*</sup>, **Pingjie Wang**<sup>*</sup>, Liudan Zhao, et al. _ICASSP 2025 <span style="color: #8B0000;">Oral</span>_ [[Paper]](https://doi.org/10.1109/ICASSP49660.2025.10889373)
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICASSP 2025 Oral</div><img src='images/publications/auscmllm.png' alt="AuscMLLM method overview" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**AuscMLLM: Bridging Classification and Reasoning in Heart Sound Analysis with a Multimodal Large Language Model**
+
+Zihan Zhao<sup>*</sup>, **Pingjie Wang**<sup>*</sup>, Liudan Zhao, Ya Zhang, Kun Sun, Xin Sun, Xin Zhou, Yanfeng Wang, Yu Wang
+
+_ICASSP 2025 <span style="color: #8B0000;">Oral</span>_
+
+[[Paper]](https://doi.org/10.1109/ICASSP49660.2025.10889373)
+
+<small>We introduce AuscMLLM, a multimodal LLM for heart-sound diagnosis with reasoning, combining textbook-driven pre-training, audio–text alignment, and logit adjustment for imbalanced clinical categories.</small>
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2024</div><img src='images/publications/auscultabase.png' alt="AuscultaBase evaluation tasks and clinical applications" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -132,6 +147,19 @@ _COLING 2024 <span style="color: #8B0000;">Oral</span>_
 </div>
 </div>
 
-- `EMNLP 2024` HSDreport: Heart Sound Diagnosis with Echocardiography Reports. Zihan Zhao<sup>*</sup>, **Pingjie Wang**<sup>*</sup>, Liudan Zhao, et al. _EMNLP 2024 Findings_ [[Paper]](https://aclanthology.org/2024.findings-emnlp.664/)
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2024 Findings</div><img src='images/publications/hsdreport.png' alt="HSDreport framework overview" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**HSDreport: Heart Sound Diagnosis with Echocardiography Reports**
+
+Zihan Zhao<sup>*</sup>, **Pingjie Wang**<sup>*</sup>, Liudan Zhao, Yuchen Yang, Ya Zhang, Kun Sun, Xin Sun, Xin Zhou, Yu Wang, Yanfeng Wang
+
+_EMNLP 2024 Findings_
+
+[[Paper]](https://aclanthology.org/2024.findings-emnlp.664/)
+
+<small>We introduce HSDreport, a benchmark that predicts echocardiography-report abnormalities from heart sounds, and a knowledge-aware query-based transformer that substantially outperforms prior HSD methods and multimodal LLMs.</small>
+</div>
+</div>
 
 - `COLING 2024` CE-VDG: Counterfactual Entropy-based Bias Reduction for Video-grounded Dialogue Generation. Hongcheng Liu, **Pingjie Wang**, Zhiyuan Zhu, Yanfeng Wang, Yu Wang. _COLING 2024_. [[Paper]](https://aclanthology.org/2024.lrec-main.264/)
